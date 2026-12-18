@@ -1,0 +1,56 @@
+/* LookalikeTip.css - soft lilac tip box listing how two look-alike signs differ */
+.lookalike-tip {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: #f4f2ff;
+  border: 1.5px solid #ddd8ff;
+  color: #2a2160;
+  text-align: left;
+}
+
+.lookalike-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  font-weight: 800;
+  font-size: 0.875rem;
+  color: #5b5291;
+}
+.lookalike-title svg { color: #8a82ff; flex: none; }
+
+.lookalike-tip ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.lookalike-tip li {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, max-content) 1fr;
+  gap: 10px;
+  align-items: baseline;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.lookalike-tip li strong {
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  padding: 1px 10px;
+  border-radius: 9999px;
+  background: #fff;
+  border: 1px solid #ddd8ff;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.lookalike-text { margin: 0; font-size: 0.9rem; }
+
+@media (max-width: 480px) {
+  .lookalike-tip li { grid-template-columns: 1fr; gap: 2px; }
+  .lookalike-tip li strong { justify-self: start; }
+}

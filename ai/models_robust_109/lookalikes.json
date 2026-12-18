@@ -1,0 +1,662 @@
+{
+ "pairs": {
+  "GOOD|THANK YOU": {
+   "score": 27,
+   "hint": "GOOD: flat hand moves down from your chin onto your other palm. THANK YOU: flat hand moves forward from your chin."
+  },
+  "MY|PLEASE": {
+   "score": 19,
+   "hint": "MY: flat hand on your chest. PLEASE: one flat hand circles on your chest."
+  },
+  "CAR|DRIVE": {
+   "score": 16,
+   "hint": "CAR: both fists hold and turn a steering wheel. DRIVE: both fists hold a steering wheel and move forward."
+  },
+  "BROTHER|SISTER": {
+   "score": 13,
+   "hint": "BROTHER: L-hand at your forehead drops onto your other hand. SISTER: L-hand at your jaw drops onto your other hand."
+  },
+  "FATHER|MOTHER": {
+   "score": 11,
+   "hint": "FATHER: open hand, thumb taps your forehead. MOTHER: open hand, thumb taps your chin."
+  },
+  "HAPPY|PLEASE": {
+   "score": 11,
+   "hint": "HAPPY: flat hand brushes up your chest. PLEASE: one flat hand circles on your chest."
+  },
+  "DOCTOR|NIGHT": {
+   "score": 10,
+   "hint": "DOCTOR: fingertips tap the inside of your other wrist. NIGHT: bent hand arcs down over your other wrist."
+  },
+  "AGAIN|DOCTOR": {
+   "score": 10,
+   "hint": "AGAIN: bent hand flips over into your other palm. DOCTOR: fingertips tap the inside of your other wrist."
+  },
+  "HAPPY|MY": {
+   "score": 10,
+   "hint": "HAPPY: flat hand brushes up your chest. MY: flat hand on your chest."
+  },
+  "HELP|SORRY": {
+   "score": 10,
+   "hint": "HELP: both hands: a thumb-up fist rests on your flat palm and both lift up. SORRY: one fist circles on your chest."
+  },
+  "SCHOOL|STOP": {
+   "score": 9,
+   "hint": "SCHOOL: flat hand claps twice on your other palm. STOP: edge of your flat hand chops down once onto your other palm."
+  },
+  "WAIT|WANT": {
+   "score": 8,
+   "hint": "WAIT: both hands held to one side, fingers wiggle. WANT: both clawed hands pull toward you."
+  },
+  "SAD|WAIT": {
+   "score": 7,
+   "hint": "SAD: both open hands move down in front of your face. WAIT: both hands held to one side, fingers wiggle."
+  },
+  "ME|SORRY": {
+   "score": 7,
+   "hint": "ME: point to your own chest. SORRY: one fist circles on your chest."
+  },
+  "NIGHT|SLOW": {
+   "score": 7,
+   "hint": "NIGHT: bent hand arcs down over your other wrist. SLOW: one hand slides slowly up the back of your other hand."
+  },
+  "READ|WHAT": {
+   "score": 6,
+   "hint": "READ: V-fingers move down over your flat palm, like eyes reading. WHAT: both open hands, palms up, shake a little."
+  },
+  "FEEL|HAPPY": {
+   "score": 6,
+   "hint": "FEEL: middle finger brushes up your chest. HAPPY: flat hand brushes up your chest."
+  },
+  "THINK|UNDERSTAND": {
+   "score": 6,
+   "hint": "THINK: index finger touches your forehead. UNDERSTAND: fist near your forehead, index finger flicks up."
+  },
+  "HOW|TIRED": {
+   "score": 5,
+   "hint": "HOW: both bent hands, knuckles together, roll forward. TIRED: bent hands on your chest drop downward."
+  },
+  "BOOK|SCHOOL": {
+   "score": 5,
+   "hint": "BOOK: flat palms together open like a book. SCHOOL: flat hand claps twice on your other palm."
+  },
+  "DEAF|WHERE": {
+   "score": 5,
+   "hint": "DEAF: index finger touches near your ear, then near your mouth. WHERE: index finger up, shakes side to side."
+  },
+  "LEARN|STUDENT": {
+   "score": 5,
+   "hint": "LEARN: grab from your palm and bring it to your forehead. STUDENT: like LEARN, then both flat hands slide down your sides."
+  },
+  "SLOW|TIME": {
+   "score": 5,
+   "hint": "SLOW: one hand slides slowly up the back of your other hand. TIME: index finger taps the back of your wrist."
+  },
+  "FATHER|HELLO": {
+   "score": 4,
+   "hint": "FATHER: open hand, thumb taps your forehead. HELLO: flat hand starts at your forehead and moves out, like a salute."
+  },
+  "FINE|MOTHER": {
+   "score": 4,
+   "hint": "FINE: open hand, thumb taps your chest. MOTHER: open hand, thumb taps your chin."
+  },
+  "HUNGRY|PLEASE": {
+   "score": 4,
+   "hint": "HUNGRY: C-hand moves down your chest. PLEASE: one flat hand circles on your chest."
+  },
+  "AGAIN|WRITE": {
+   "score": 4,
+   "hint": "AGAIN: bent hand flips over into your other palm. WRITE: pinched fingers, like holding a pen, slide across your palm."
+  },
+  "GOOD|HAPPY": {
+   "score": 4,
+   "hint": "GOOD: flat hand moves down from your chin onto your other palm. HAPPY: flat hand brushes up your chest."
+  },
+  "COME|PHONE": {
+   "score": 4,
+   "hint": "COME: index fingers curl toward you. PHONE: Y-hand (thumb and pinky out) at your ear."
+  },
+  "FEEL|MY": {
+   "score": 4,
+   "hint": "FEEL: middle finger brushes up your chest. MY: flat hand on your chest."
+  },
+  "DOCTOR|STUDENT": {
+   "score": 3,
+   "hint": "DOCTOR: fingertips tap the inside of your other wrist. STUDENT: like LEARN, then both flat hands slide down your sides."
+  },
+  "DEAF|NEED": {
+   "score": 3,
+   "hint": "DEAF: index finger touches near your ear, then near your mouth. NEED: bent index finger moves down twice."
+  },
+  "NEED|YOU": {
+   "score": 3,
+   "hint": "NEED: bent index finger moves down twice. YOU: point forward at the other person."
+  },
+  "HAPPY|THANK YOU": {
+   "score": 3,
+   "hint": "HAPPY: flat hand brushes up your chest. THANK YOU: flat hand moves forward from your chin."
+  },
+  "AGAIN|NIGHT": {
+   "score": 3,
+   "hint": "AGAIN: bent hand flips over into your other palm. NIGHT: bent hand arcs down over your other wrist."
+  },
+  "HELP|LOVE": {
+   "score": 3,
+   "hint": "HELP: both hands: a thumb-up fist rests on your flat palm and both lift up. LOVE: both fists crossed over your chest."
+  },
+  "DEAF|YOU": {
+   "score": 3,
+   "hint": "DEAF: index finger touches near your ear, then near your mouth. YOU: point forward at the other person."
+  },
+  "FINE|YOUR": {
+   "score": 3,
+   "hint": "FINE: open hand, thumb taps your chest. YOUR: flat palm pushes forward toward the other person."
+  },
+  "DOCTOR|SLOW": {
+   "score": 2,
+   "hint": "DOCTOR: fingertips tap the inside of your other wrist. SLOW: one hand slides slowly up the back of your other hand."
+  },
+  "DOCTOR|WRITE": {
+   "score": 2,
+   "hint": "DOCTOR: fingertips tap the inside of your other wrist. WRITE: pinched fingers, like holding a pen, slide across your palm."
+  },
+  "DOCTOR|STOP": {
+   "score": 2,
+   "hint": "DOCTOR: fingertips tap the inside of your other wrist. STOP: edge of your flat hand chops down once onto your other palm."
+  },
+  "DOCTOR|SCHOOL": {
+   "score": 2,
+   "hint": "DOCTOR: fingertips tap the inside of your other wrist. SCHOOL: flat hand claps twice on your other palm."
+  },
+  "DOCTOR|MORE": {
+   "score": 2,
+   "hint": "DOCTOR: fingertips tap the inside of your other wrist. MORE: fingertips of both hands tap together."
+  },
+  "DOCTOR|DRINK": {
+   "score": 2,
+   "hint": "DOCTOR: fingertips tap the inside of your other wrist. DRINK: C-hand tips toward your mouth, like a cup."
+  },
+  "DRINK|FINE": {
+   "score": 2,
+   "hint": "DRINK: C-hand tips toward your mouth, like a cup. FINE: open hand, thumb taps your chest."
+  },
+  "HELP|NICE": {
+   "score": 2,
+   "hint": "HELP: both hands: a thumb-up fist rests on your flat palm and both lift up. NICE: flat hand slides across your other palm."
+  },
+  "COFFEE|HOW": {
+   "score": 2,
+   "hint": "COFFEE: one fist grinds in a circle on top of the other fist. HOW: both bent hands, knuckles together, roll forward."
+  },
+  "BOOK|MOTHER": {
+   "score": 2,
+   "hint": "BOOK: flat palms together open like a book. MOTHER: open hand, thumb taps your chin."
+  },
+  "NEED|YES": {
+   "score": 2,
+   "hint": "NEED: bent index finger moves down twice. YES: fist nods up and down."
+  },
+  "NICE|SCHOOL": {
+   "score": 2,
+   "hint": "NICE: flat hand slides across your other palm. SCHOOL: flat hand claps twice on your other palm."
+  },
+  "HUNGRY|THANK YOU": {
+   "score": 2,
+   "hint": "HUNGRY: C-hand moves down your chest. THANK YOU: flat hand moves forward from your chin."
+  },
+  "SAD|WANT": {
+   "score": 2,
+   "hint": "SAD: both open hands move down in front of your face. WANT: both clawed hands pull toward you."
+  },
+  "BOOK|WATER": {
+   "score": 2,
+   "hint": "BOOK: flat palms together open like a book. WATER: W-hand (three fingers up) taps your chin."
+  },
+  "STOP|WHAT": {
+   "score": 2,
+   "hint": "STOP: edge of your flat hand chops down once onto your other palm. WHAT: both open hands, palms up, shake a little."
+  },
+  "STUDENT|WHAT": {
+   "score": 2,
+   "hint": "STUDENT: like LEARN, then both flat hands slide down your sides. WHAT: both open hands, palms up, shake a little."
+  },
+  "KNOW|WHY": {
+   "score": 2,
+   "hint": "KNOW: fingertips tap your forehead. WHY: touch your forehead, then pull away into a Y-hand."
+  },
+  "NICE|SLOW": {
+   "score": 2,
+   "hint": "NICE: flat hand slides across your other palm. SLOW: one hand slides slowly up the back of your other hand."
+  },
+  "SLOW|WRITE": {
+   "score": 2,
+   "hint": "SLOW: one hand slides slowly up the back of your other hand. WRITE: pinched fingers, like holding a pen, slide across your palm."
+  },
+  "SEE|WATER": {
+   "score": 2,
+   "hint": "SEE: V-fingers move forward from your eyes. WATER: W-hand (three fingers up) taps your chin."
+  },
+  "READ|STOP": {
+   "score": 2,
+   "hint": "READ: V-fingers move down over your flat palm, like eyes reading. STOP: edge of your flat hand chops down once onto your other palm."
+  },
+  "AGAIN|WANT": {
+   "score": 2,
+   "hint": "AGAIN: bent hand flips over into your other palm. WANT: both clawed hands pull toward you."
+  },
+  "SCHOOL|SLOW": {
+   "score": 2,
+   "hint": "SCHOOL: flat hand claps twice on your other palm. SLOW: one hand slides slowly up the back of your other hand."
+  },
+  "STUDENT|WAIT": {
+   "score": 2,
+   "hint": "STUDENT: like LEARN, then both flat hands slide down your sides. WAIT: both hands held to one side, fingers wiggle."
+  },
+  "DEAF|STUDENT": {
+   "score": 2,
+   "hint": "DEAF: index finger touches near your ear, then near your mouth. STUDENT: like LEARN, then both flat hands slide down your sides."
+  },
+  "COME|KNOW": {
+   "score": 2,
+   "hint": "COME: index fingers curl toward you. KNOW: fingertips tap your forehead."
+  },
+  "LOVE|ME": {
+   "score": 2,
+   "hint": "LOVE: both fists crossed over your chest. ME: point to your own chest."
+  },
+  "BOOK|SLEEP": {
+   "score": 2,
+   "hint": "BOOK: flat palms together open like a book. SLEEP: open hand closes as it moves down over your face."
+  },
+  "YOU|YOUR": {
+   "score": 2,
+   "hint": "YOU: point forward at the other person. YOUR: flat palm pushes forward toward the other person."
+  },
+  "DEAF|SISTER": {
+   "score": 2,
+   "hint": "DEAF: index finger touches near your ear, then near your mouth. SISTER: L-hand at your jaw drops onto your other hand."
+  },
+  "READ|WRITE": {
+   "score": 2,
+   "hint": "READ: V-fingers move down over your flat palm, like eyes reading. WRITE: pinched fingers, like holding a pen, slide across your palm."
+  },
+  "NICE|STUDENT": {
+   "score": 2,
+   "hint": "NICE: flat hand slides across your other palm. STUDENT: like LEARN, then both flat hands slide down your sides."
+  },
+  "FEEL|THANK YOU": {
+   "score": 2,
+   "hint": "FEEL: middle finger brushes up your chest. THANK YOU: flat hand moves forward from your chin."
+  },
+  "READ|SAD": {
+   "score": 2,
+   "hint": "READ: V-fingers move down over your flat palm, like eyes reading. SAD: both open hands move down in front of your face."
+  },
+  "NICE|STOP": {
+   "score": 2,
+   "hint": "NICE: flat hand slides across your other palm. STOP: edge of your flat hand chops down once onto your other palm."
+  },
+  "HUNGRY|MY": {
+   "score": 2,
+   "hint": "HUNGRY: C-hand moves down your chest. MY: flat hand on your chest."
+  },
+  "MILK|SLEEP": {
+   "score": 2,
+   "hint": "MILK: one hand squeezes open and closed, like milking. SLEEP: open hand closes as it moves down over your face."
+  },
+  "HUNGRY|NO": {
+   "score": 2,
+   "hint": "HUNGRY: C-hand moves down your chest. NO: index and middle finger snap onto your thumb."
+  },
+  "FEEL|LEARN": {
+   "score": 2,
+   "hint": "FEEL: middle finger brushes up your chest. LEARN: grab from your palm and bring it to your forehead."
+  },
+  "FINE|SCHOOL": {
+   "score": 2,
+   "hint": "FINE: open hand, thumb taps your chest. SCHOOL: flat hand claps twice on your other palm."
+  },
+  "SISTER|YOU": {
+   "score": 2,
+   "hint": "SISTER: L-hand at your jaw drops onto your other hand. YOU: point forward at the other person."
+  },
+  "AGAIN|STOP": {
+   "score": 2,
+   "hint": "AGAIN: bent hand flips over into your other palm. STOP: edge of your flat hand chops down once onto your other palm."
+  },
+  "ME|WE": {
+   "score": 2,
+   "hint": "ME: point to your own chest. WE: index finger touches one shoulder, then the other."
+  },
+  "BOOK|NICE": {
+   "score": 2,
+   "hint": "BOOK: flat palms together open like a book. NICE: flat hand slides across your other palm."
+  },
+  "HAPPY|STOP": {
+   "score": 2,
+   "hint": "HAPPY: flat hand brushes up your chest. STOP: edge of your flat hand chops down once onto your other palm."
+  },
+  "HAPPY|WRITE": {
+   "score": 2,
+   "hint": "HAPPY: flat hand brushes up your chest. WRITE: pinched fingers, like holding a pen, slide across your palm."
+  },
+  "AGAIN|SLOW": {
+   "score": 2,
+   "hint": "AGAIN: bent hand flips over into your other palm. SLOW: one hand slides slowly up the back of your other hand."
+  }
+ },
+ "by_sign": {
+  "GOOD": [
+   "THANK YOU",
+   "HAPPY"
+  ],
+  "THANK YOU": [
+   "GOOD",
+   "HAPPY",
+   "HUNGRY"
+  ],
+  "MY": [
+   "PLEASE",
+   "HAPPY",
+   "FEEL"
+  ],
+  "PLEASE": [
+   "MY",
+   "HAPPY",
+   "HUNGRY"
+  ],
+  "CAR": [
+   "DRIVE"
+  ],
+  "DRIVE": [
+   "CAR"
+  ],
+  "BROTHER": [
+   "SISTER"
+  ],
+  "SISTER": [
+   "BROTHER",
+   "DEAF",
+   "YOU"
+  ],
+  "FATHER": [
+   "MOTHER",
+   "HELLO"
+  ],
+  "MOTHER": [
+   "FATHER",
+   "FINE",
+   "BOOK"
+  ],
+  "HAPPY": [
+   "PLEASE",
+   "MY",
+   "FEEL"
+  ],
+  "DOCTOR": [
+   "NIGHT",
+   "AGAIN",
+   "STUDENT"
+  ],
+  "NIGHT": [
+   "DOCTOR",
+   "SLOW",
+   "AGAIN"
+  ],
+  "AGAIN": [
+   "DOCTOR",
+   "WRITE",
+   "NIGHT"
+  ],
+  "HELP": [
+   "SORRY",
+   "LOVE",
+   "NICE"
+  ],
+  "SORRY": [
+   "HELP",
+   "ME"
+  ],
+  "SCHOOL": [
+   "STOP",
+   "BOOK",
+   "DOCTOR"
+  ],
+  "STOP": [
+   "SCHOOL",
+   "DOCTOR",
+   "WHAT"
+  ],
+  "WAIT": [
+   "WANT",
+   "SAD",
+   "STUDENT"
+  ],
+  "WANT": [
+   "WAIT",
+   "SAD",
+   "AGAIN"
+  ],
+  "SAD": [
+   "WAIT",
+   "WANT",
+   "READ"
+  ],
+  "ME": [
+   "SORRY",
+   "LOVE",
+   "WE"
+  ],
+  "SLOW": [
+   "NIGHT",
+   "TIME",
+   "DOCTOR"
+  ],
+  "READ": [
+   "WHAT",
+   "STOP",
+   "WRITE"
+  ],
+  "WHAT": [
+   "READ",
+   "STOP",
+   "STUDENT"
+  ],
+  "FEEL": [
+   "HAPPY",
+   "MY",
+   "THANK YOU"
+  ],
+  "THINK": [
+   "UNDERSTAND"
+  ],
+  "UNDERSTAND": [
+   "THINK"
+  ],
+  "HOW": [
+   "TIRED",
+   "COFFEE"
+  ],
+  "TIRED": [
+   "HOW"
+  ],
+  "BOOK": [
+   "SCHOOL",
+   "MOTHER",
+   "WATER"
+  ],
+  "DEAF": [
+   "WHERE",
+   "NEED",
+   "YOU"
+  ],
+  "WHERE": [
+   "DEAF"
+  ],
+  "LEARN": [
+   "STUDENT",
+   "FEEL"
+  ],
+  "STUDENT": [
+   "LEARN",
+   "DOCTOR",
+   "WHAT"
+  ],
+  "TIME": [
+   "SLOW"
+  ],
+  "HELLO": [
+   "FATHER"
+  ],
+  "FINE": [
+   "MOTHER",
+   "YOUR",
+   "DRINK"
+  ],
+  "HUNGRY": [
+   "PLEASE",
+   "THANK YOU",
+   "MY"
+  ],
+  "WRITE": [
+   "AGAIN",
+   "DOCTOR",
+   "SLOW"
+  ],
+  "COME": [
+   "PHONE",
+   "KNOW"
+  ],
+  "PHONE": [
+   "COME"
+  ],
+  "NEED": [
+   "DEAF",
+   "YOU",
+   "YES"
+  ],
+  "YOU": [
+   "NEED",
+   "DEAF",
+   "YOUR"
+  ],
+  "LOVE": [
+   "HELP",
+   "ME"
+  ],
+  "YOUR": [
+   "FINE",
+   "YOU"
+  ],
+  "MORE": [
+   "DOCTOR"
+  ],
+  "DRINK": [
+   "DOCTOR",
+   "FINE"
+  ],
+  "NICE": [
+   "HELP",
+   "SCHOOL",
+   "SLOW"
+  ],
+  "COFFEE": [
+   "HOW"
+  ],
+  "YES": [
+   "NEED"
+  ],
+  "WATER": [
+   "BOOK",
+   "SEE"
+  ],
+  "KNOW": [
+   "WHY",
+   "COME"
+  ],
+  "WHY": [
+   "KNOW"
+  ],
+  "SEE": [
+   "WATER"
+  ],
+  "SLEEP": [
+   "BOOK",
+   "MILK"
+  ],
+  "MILK": [
+   "SLEEP"
+  ],
+  "NO": [
+   "HUNGRY"
+  ],
+  "WE": [
+   "ME"
+  ]
+ },
+ "how_made": {
+  "FATHER": "open hand, thumb taps your forehead",
+  "MOTHER": "open hand, thumb taps your chin",
+  "FINE": "open hand, thumb taps your chest",
+  "HELLO": "flat hand starts at your forehead and moves out, like a salute",
+  "HELP": "both hands: a thumb-up fist rests on your flat palm and both lift up",
+  "SORRY": "one fist circles on your chest",
+  "PLEASE": "one flat hand circles on your chest",
+  "SCHOOL": "flat hand claps twice on your other palm",
+  "STOP": "edge of your flat hand chops down once onto your other palm",
+  "NICE": "flat hand slides across your other palm",
+  "AGAIN": "bent hand flips over into your other palm",
+  "WRITE": "pinched fingers, like holding a pen, slide across your palm",
+  "SAD": "both open hands move down in front of your face",
+  "WAIT": "both hands held to one side, fingers wiggle",
+  "NIGHT": "bent hand arcs down over your other wrist",
+  "SLOW": "one hand slides slowly up the back of your other hand",
+  "TIME": "index finger taps the back of your wrist",
+  "ME": "point to your own chest",
+  "WE": "index finger touches one shoulder, then the other",
+  "YOU": "point forward at the other person",
+  "HOW": "both bent hands, knuckles together, roll forward",
+  "TIRED": "bent hands on your chest drop downward",
+  "LEARN": "grab from your palm and bring it to your forehead",
+  "STUDENT": "like LEARN, then both flat hands slide down your sides",
+  "COME": "index fingers curl toward you",
+  "WHY": "touch your forehead, then pull away into a Y-hand",
+  "PHONE": "Y-hand (thumb and pinky out) at your ear",
+  "BROTHER": "L-hand at your forehead drops onto your other hand",
+  "SISTER": "L-hand at your jaw drops onto your other hand",
+  "COFFEE": "one fist grinds in a circle on top of the other fist",
+  "DRINK": "C-hand tips toward your mouth, like a cup",
+  "EAT": "fingertips pinched together tap your mouth",
+  "NEED": "bent index finger moves down twice",
+  "KNOW": "fingertips tap your forehead",
+  "THINK": "index finger touches your forehead",
+  "LOVE": "both fists crossed over your chest",
+  "WANT": "both clawed hands pull toward you",
+  "UNDERSTAND": "fist near your forehead, index finger flicks up",
+  "YES": "fist nods up and down",
+  "NO": "index and middle finger snap onto your thumb",
+  "DOCTOR": "fingertips tap the inside of your other wrist",
+  "WATER": "W-hand (three fingers up) taps your chin",
+  "MORE": "fingertips of both hands tap together",
+  "MILK": "one hand squeezes open and closed, like milking",
+  "GOOD": "flat hand moves down from your chin onto your other palm",
+  "THANK YOU": "flat hand moves forward from your chin",
+  "HAPPY": "flat hand brushes up your chest",
+  "FEEL": "middle finger brushes up your chest",
+  "MY": "flat hand on your chest",
+  "YOUR": "flat palm pushes forward toward the other person",
+  "WHERE": "index finger up, shakes side to side",
+  "WHAT": "both open hands, palms up, shake a little",
+  "DEAF": "index finger touches near your ear, then near your mouth",
+  "HEARING": "index finger circles forward in front of your mouth",
+  "CAR": "both fists hold and turn a steering wheel",
+  "DRIVE": "both fists hold a steering wheel and move forward",
+  "BOOK": "flat palms together open like a book",
+  "READ": "V-fingers move down over your flat palm, like eyes reading",
+  "SEE": "V-fingers move forward from your eyes",
+  "SLEEP": "open hand closes as it moves down over your face",
+  "HUNGRY": "C-hand moves down your chest",
+  "THANK": "flat hand moves forward from your chin"
+ },
+ "made_by": "expansion_100/lookalikes.py"
+}

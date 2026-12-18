@@ -1,0 +1,166 @@
+/* SentenceResult.css - continuous recognition result (light theme, uses global tokens) */
+
+.sentence-result {
+  padding: var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-align: left;
+}
+
+.sentence-result.is-empty {
+  border-style: dashed;
+}
+
+.sentence-kind {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.sentence-text {
+  margin-top: var(--space-1);
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-text-primary);
+  text-wrap: balance;
+}
+
+.sentence-speak {
+  margin-top: var(--space-3);
+  min-height: 40px;
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+}
+
+.sentence-speak:hover { border-color: var(--color-primary); }
+
+.sentence-signs {
+  list-style: none;
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+
+.sentence-sign {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(6.5rem, 10rem) 1fr 3.25rem;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-primary);
+}
+
+.sentence-sign-order {
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.sentence-sign-name { font-weight: 700; letter-spacing: 0.02em; }
+
+.sentence-sign-meter {
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-alt);
+  overflow: hidden;
+}
+
+.sentence-sign-meter span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-primary-dark);
+}
+
+.sentence-sign.is-unclear .sentence-sign-name { color: #92400e; }
+.sentence-sign.is-unclear .sentence-sign-meter span { background: #d97706; }
+
+.sentence-sign-pct {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-secondary);
+}
+
+.sentence-sign-alts {
+  grid-column: 2 / -1;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.sentence-result-hint {
+  margin-top: var(--space-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  max-width: 65ch;
+}
+
+.sentence-result .reliability-note {
+  margin: 0 0 var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+  background: var(--color-warning-light);
+  border: 1px solid #f5d48a;
+  color: #713f12;
+}
+
+.sentence-note {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+/* "One sign / Sentence" switch shared by both modes */
+.mode-switch {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+}
+
+.mode-switch button {
+  min-height: 36px;
+  padding: 0 var(--space-4);
+  border: 0;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+}
+
+.mode-switch button[aria-pressed='true'] {
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  box-shadow: 0 1px 3px rgba(26, 26, 62, 0.12);
+}
+
+.mode-switch button:focus-visible,
+.sentence-speak:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .sentence-result { padding: var(--space-4); }
+  .sentence-text { font-size: var(--font-size-xl); }
+  .sentence-sign { grid-template-columns: 1.75rem minmax(5.5rem, 1fr) 1fr 3rem; }
+}

@@ -1,0 +1,50 @@
+SignBridge AI – GRU Model Test Report
+==================================================
+Dataset   : ASL Citizen (Desai et al., 2023, arXiv:2304.05934)
+Signs     : 25 (DOCTOR, DRINK, EAT, FAMILY, FINISH, GO, HELLO, HELP, HOW, LIKE, MOTHER, NEED, NO, PLEASE, SCHOOL, SORRY, THANK YOU, WANT, WATER, WHAT, WHERE, WHO, WHY, WORK, YES)
+Test split: 321 videos (signer-independent)
+Best epoch: 29 (val_acc=74.2%)
+
+Overall Metrics
+------------------------------
+  Accuracy  : 0.6760  (67.6%)
+  Precision : 0.6818  (macro)
+  Recall    : 0.6704  (macro)
+  F1-score  : 0.6634  (macro)
+
+Per-class Accuracy
+------------------------------
+  DOCTOR          38.5%  (13 samples)
+  DRINK           76.9%  (13 samples)
+  EAT             76.5%  (17 samples)
+  FAMILY          83.3%  (12 samples)
+  FINISH          92.9%  (14 samples)
+  GO              76.9%  (13 samples)
+  HELLO           85.7%  (14 samples)
+  HELP            69.2%  (13 samples)
+  HOW             63.6%  (11 samples)
+  LIKE            50.0%  (12 samples)
+  MOTHER          40.0%  (15 samples)
+  NEED            25.0%  (12 samples)
+  NO              18.2%  (11 samples)
+  PLEASE          76.9%  (13 samples)
+  SCHOOL          63.6%  (11 samples)
+  SORRY           75.0%  (12 samples)
+  THANK YOU       58.3%  (12 samples)
+  WANT           100.0%  (12 samples)
+  WATER           91.7%  (12 samples)
+  WHAT            84.6%  (13 samples)
+  WHERE           53.8%  (13 samples)
+  WHO             50.0%  (14 samples)
+  WHY             78.6%  (14 samples)
+  WORK            86.7%  (15 samples)
+  YES             60.0%  (10 samples)
+
+Notes
+------------------------------
+  - These are REAL numbers from the held-out test split.
+  - Test split never seen during training or model selection.
+  - Each class has ~10-17 test samples (small dataset — take results with caution).
+  - Signer-independent splits: no participant appears in two splits.
+  - Augmentation (mirror, noise, time-warp) applied to training set only.
+  - Model: 2-layer GRU (256→128 hidden units), dropout=0.4.

@@ -1,0 +1,13 @@
+# requirements_train.txt
+# Install these for training the GRU model.
+# Run from C:\asl_citizen_download with the venv active:
+#   .\venv\Scripts\pip.exe install -r requirements_train.txt
+#
+# PyTorch CPU-only (safe for any Windows laptop; use GPU build separately if you have CUDA)
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+# Scikit-learn for metrics (confusion matrix, F1, etc.)
+scikit-learn>=1.3.0
+# Already in venv but listed for completeness
+numpy<2

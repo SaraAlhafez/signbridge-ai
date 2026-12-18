@@ -1,0 +1,97 @@
+/* LearnPage.css */
+.learn-page { background: var(--color-bg); }
+
+.learn-header { margin-bottom: var(--space-10); }
+.learn-header h1 { margin-bottom: var(--space-2); }
+.learn-header p  { color: var(--color-text-muted); font-size: var(--font-size-lg); }
+
+.learn-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+.stat-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  text-align: center;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+.stat-icon { font-size: 1.8rem; display: block; margin-bottom: var(--space-2); }
+.stat-num  { font-size: var(--font-size-2xl); font-weight: 800; color: var(--color-primary); }
+.stat-label{ font-size: var(--font-size-sm); color: var(--color-text-muted); }
+
+.cat-tabs {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+  flex-wrap: wrap;
+}
+.cat-tab {
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+.cat-tab:hover, .cat-tab.active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.sign-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-5);
+  margin-bottom: var(--space-10);
+}
+.sign-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+  display: flex;
+  flex-direction: column;
+}
+.sign-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.sign-card.done  { border-color: var(--color-success); }
+
+.sign-card-top {
+  padding: var(--space-5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sign-emoji { font-size: 2.2rem; }
+.sign-done-badge {
+  background: var(--color-success-light);
+  color: var(--color-success);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.sign-card-body { padding: 0 var(--space-4) var(--space-3); flex: 1; }
+.sign-name     { font-size: var(--font-size-lg); font-weight: 800; margin-bottom: 2px; letter-spacing: 0.5px; }
+.sign-category { font-size: var(--font-size-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: var(--space-2); }
+.sign-desc     { font-size: var(--font-size-sm); color: var(--color-text-muted); line-height: 1.5; margin-bottom: var(--space-2); }
+.sign-acc      { font-size: var(--font-size-sm); color: var(--color-text-secondary); }
+
+.sign-practice-btn { margin: var(--space-3); border-radius: var(--radius-md); }
+
+.learn-note { margin-top: var(--space-8); }
+
+@media (max-width: 768px) {
+  .learn-stats { grid-template-columns: repeat(2, 1fr); }
+  .sign-grid   { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+}
